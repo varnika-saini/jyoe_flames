@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/*
+  Aroma Artistry — luxury handmade candle brand.
+  Palette: blush pink · cream · white · gold.
+*/
+
+@theme {
+  --color-cream: #fbf6ef;
+  --color-cream-deep: #f4ead9;
+  --color-blush: #f7e3e0;
+  --color-blush-deep: #ecc7c2;
+  --color-rose: #d99a95;
+  --color-gold: #c9a24b;
+  --color-gold-soft: #e3c987;
+  --color-gold-deep: #a87f2e;
+  --color-ink: #3a2f2a;
+  --color-ink-soft: #6b5d55;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+
+  --shadow-soft: 0 10px 40px -12px rgba(58, 47, 42, 0.18);
+  --shadow-glow: 0 0 60px -10px rgba(227, 201, 135, 0.5);
+}
+
+:root {
+  --background: #fbf6ef;
+  --foreground: #3a2f2a;
+}
+
+* {
+  border-color: color-mix(in srgb, var(--color-gold) 18%, transparent);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Prevent stray horizontal overflow (e.g. large hero text on small phones)
+     from widening the layout viewport and pushing the fixed navbar off-screen.
+     `clip` avoids creating a scroll container, so smooth-scroll still works. */
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-gold-soft);
+  color: var(--color-ink);
+}
+
+/* Elegant thin scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-blush-deep);
+  border-radius: 999px;
+  border: 2px solid var(--color-cream-deep);
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(120deg, var(--color-gold-deep), var(--color-gold-soft), var(--color-gold-deep));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass {
+    background: color-mix(in srgb, var(--color-cream) 70%, transparent);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+  }
+
+  .glass-strong {
+    background: color-mix(in srgb, #ffffff 82%, transparent);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+  }
+
+  .section-x {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  @media (min-width: 1024px) {
+    .section-x {
+      padding-left: 4rem;
+      padding-right: 4rem;
+    }
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  .shimmer {
+    background: linear-gradient(
+      100deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.6) 50%,
+      transparent 80%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2.5s infinite;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-22px) rotate(4deg);
+  }
+}
+
+@keyframes flicker {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 9s ease-in-out infinite;
+}
+.animate-flicker {
+  animation: flicker 3.5s ease-in-out infinite;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

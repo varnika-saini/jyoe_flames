@@ -1,0 +1,31 @@
+📸  PUT YOUR PRODUCT PHOTOS IN THIS FOLDER
+=============================================
+
+This is the folder:
+   D:\Aroma-candle\public\images\products\
+
+HOW TO ADD YOUR PRODUCTS (super simple):
+
+1. Save your candle photos into THIS folder.
+   - JPG or PNG works great.
+   - Square photos look best (but any size is fine).
+   - Give each one a simple name with no spaces, for example:
+        rose-candle.jpg
+        vanilla-cupcake.jpg
+        diwali-hamper.jpg
+
+2. For EACH photo, tell Claude:
+        • the product NAME        (e.g. "Rose Garden Candle")
+        • the CATEGORY            (Floral / Tea Light / Ocean / Dessert /
+                                   Mithai / Crochet / Gift Hamper / Return Gift)
+        • the PRICE               (e.g. ₹549)
+        • (optional) a description — if you skip it, Claude will write one.
+
+   You can just paste a list like:
+        rose-candle.jpg    | Rose Garden | Floral  | ₹549
+        vanilla.jpg        | Vanilla Cupcake | Dessert | ₹499
+        diwali-hamper.jpg  | Festive Hamper | Gift Hamper | ₹1999
+
+3. Claude will connect every photo to your website automatically.
+
+That's it! 💛
