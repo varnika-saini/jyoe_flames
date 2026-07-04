@@ -18,7 +18,7 @@ export function About() {
           <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2rem] shadow-soft">
             <Image
               src="/images/img2.jpeg"
-              alt="Hand-pouring an Aroma Artistry candle"
+              alt="Hand-pouring a Jyoe Flames candle"
               fill
               sizes="(max-width: 1024px) 90vw, 40vw"
               className="object-cover"
@@ -47,7 +47,7 @@ export function About() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-5 text-base leading-relaxed text-ink-soft sm:text-lg">
-              Aroma Artistry began with a simple joy — the warm flicker of a
+              Jyoe Flames began with a simple joy — the warm flicker of a
               candle turning an ordinary evening into something special. What
               started as a passion project is now a woman-led studio crafting
               premium soy candles, crochet keepsakes and thoughtful gift hampers.

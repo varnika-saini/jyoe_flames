@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     "gift hampers",
     "return gifts",
     "crochet",
-    "Aroma Artistry",
+    "Jyoe Flames",
   ],
   openGraph: {
     title: `${site.name} — ${site.tagline}`,

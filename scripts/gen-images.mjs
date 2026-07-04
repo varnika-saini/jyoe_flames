@@ -90,7 +90,7 @@ function write(name, content) {
 }
 
 // --- Hero + about + brand assets ---
-write("hero.svg", svg({ w: 1600, h: 1000, pal: palettes.hero, label: "Aroma Artistry", sub: "Handmade Candles", seed: 7 }));
+write("hero.svg", svg({ w: 1600, h: 1000, pal: palettes.hero, label: "Jyoe Flames", sub: "Handmade Candles", seed: 7 }));
 write("about.svg", svg({ w: 1000, h: 1200, pal: palettes.about, label: "Poured by hand", sub: "Small batch", seed: 3 }));
 
 // --- Categories ---
@@ -105,7 +105,7 @@ const categories = [
   ["gift", "Return Gifts"],
 ];
 categories.forEach(([key, label], i) => {
-  write(`category-${key}.svg`, svg({ w: 900, h: 1100, pal: palettes[key], label, sub: "Aroma Artistry", seed: i + 2 }));
+  write(`category-${key}.svg`, svg({ w: 900, h: 1100, pal: palettes[key], label, sub: "Jyoe Flames", seed: i + 2 }));
 });
 
 // --- Products (image per product name) ---
@@ -139,7 +139,7 @@ const heights = [1100, 900, 1300, 1000, 1200, 950, 1150, 1050, 900, 1250, 1000, 
 heights.forEach((h, i) => {
   const keys = Object.keys(palettes).filter((k) => !["hero", "about", "instagram"].includes(k));
   const pal = palettes[keys[i % keys.length]];
-  write(`gram-${i + 1}.svg`, svg({ w: 900, h, pal, label: "@aroma_artistry", sub: "candles", seed: i + 21 }));
+  write(`gram-${i + 1}.svg`, svg({ w: 900, h, pal, label: "@jyoe_flames", sub: "candles", seed: i + 21 }));
 });
 
 console.log("Generated placeholder images in public/images");

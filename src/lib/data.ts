@@ -204,7 +204,7 @@ export const testimonials: Testimonial[] = [
     name: "Ritika Malhotra",
     location: "Bengaluru",
     quote:
-      "The motichoor ladoo candle is unbelievably realistic and the daisy candles are the sweetest touch. Aroma Artistry is now my go-to gift shop.",
+      "The motichoor ladoo candle is unbelievably realistic and the daisy candles are the sweetest touch. Jyoe Flames is now my go-to gift shop.",
     rating: 5,
   },
   {

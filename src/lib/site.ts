@@ -6,23 +6,23 @@
 // ─────────────────────────────────────────────────────────────
 
 export const site = {
-  name: "Aroma Artistry",
+  name: "Jyoe Flames",
   tagline: "Handcrafted Candles & Gifting",
   description:
-    "Luxury handmade candles poured in small batches — floral, ocean, dessert & mithai scents, crochet creations, gift hampers and return gifts. Handcrafted with love by Aroma Artistry.",
-  url: "https://aroma-artistry.example.com",
+    "Luxury handmade candles poured in small batches — floral, ocean, dessert & mithai scents, crochet creations, gift hampers and return gifts. Handcrafted with love by Jyoe Flames.",
+  url: "https://jyoe-flames.example.com",
 
   // WhatsApp number in international format, digits only (no +, spaces or dashes).
   // Example for India: 91 followed by the 10-digit number.
   whatsappNumber: "919999999999",
 
-  instagram: "https://instagram.com/aroma_artistry_candles",
-  instagramHandle: "@aroma_artistry_candles",
-  email: "hello@aromaartistry.in",
+  instagram: "https://instagram.com/jyoe_flames",
+  instagramHandle: "@jyoe_flames",
+  email: "hello@jyoeflames.in",
   phoneDisplay: "+91 99999 99999",
 
   address: {
-    line1: "Aroma Artistry Studio",
+    line1: "Jyoe Flames Studio",
     line2: "Handmade with love",
     city: "India",
   },

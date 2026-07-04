@@ -7,7 +7,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Browse handmade soy candles, crochet keepsakes, gift hampers and return gifts by Aroma Artistry. Floral, tea light, ocean, dessert & mithai collections.",
+    "Browse handmade soy candles, crochet keepsakes, gift hampers and return gifts by Jyoe Flames. Floral, tea light, ocean, dessert & mithai collections.",
 };
 
 export default function ProductsPage() {

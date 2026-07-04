@@ -30,7 +30,7 @@ export function Hero() {
       <motion.div style={{ y: bgY }} className="absolute inset-0 -z-20">
         <Image
           src="/images/img1.jpeg"
-          alt="Aroma Artistry handmade candles"
+          alt="Jyoe Flames handmade candles"
           fill
           priority
           sizes="100vw"
