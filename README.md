@@ -1,6 +1,6 @@
-# 🕯️ Aroma Artistry — Candle Store Website
+# 🕯️ Jyoe Flames — Candle Store Website
 
-A premium, fully responsive website for **Aroma Artistry Candles** built with
+A premium, fully responsive website for **Jyoe Flames Candles** built with
 Next.js 15+ (App Router), TypeScript, Tailwind CSS, Framer Motion & next/image.
 
 Pages: **Home** · **Products** · **Contact Us**
@@ -81,4 +81,4 @@ The easiest free option is **Vercel** (made by the Next.js team):
 push this folder to GitHub, then import it at [vercel.com](https://vercel.com).
 It builds and hosts automatically.
 
-Built with 💛 for Aroma Artistry.
+Built with 💛 for Jyoe Flames.

@@ -8,7 +8,7 @@ import { site, whatsappLink } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Aroma Artistry for custom candles, bulk return gifts and gift hampers. Message us on WhatsApp or Instagram.",
+    "Get in touch with Jyoe Flames for custom candles, bulk return gifts and gift hampers. Message us on WhatsApp or Instagram.",
 };
 
 const details = [
@@ -108,7 +108,7 @@ export default function ContactPage() {
                 {site.mapEmbedUrl ? (
                   <iframe
                     src={site.mapEmbedUrl}
-                    title="Aroma Artistry location"
+                    title="Jyoe Flames location"
                     className="h-full w-full"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
